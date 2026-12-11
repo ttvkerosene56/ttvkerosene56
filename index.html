@@ -8,7 +8,7 @@
   "name": "Kerosene56",
   "alternateName": ["Kerosene 56", "Kerosene56"],
   "url": "https://kerosene56.apps.bot-hosting.cloud",
-  "description": "Kerosene 56 is a Minecraft streamer and creator behind ZenoPvP and ZenoTiers.",
+  "description": "Kerosene 56 is a Minecraft streamer and creator behind ZenoTiers.",
   "sameAs": [
     "https://www.youtube.com/@ttvkerosene56",
     "https://www.twitch.tv/ttvkerosene56",
@@ -24,7 +24,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b0b0c" />
 <title>Kerosene56, The Portfolio</title>
-<meta name="description" content="Portfolio of Kerosene (kerosene56): Minecraft streamer and content creator, owner of the Zeno ecosystem (ZenoPvP & ZenoTiers), server developer and Discord moderator." />
+<meta name="description" content="Portfolio of Kerosene (kerosene56): Minecraft streamer and content creator, tier-list developer and Discord moderator." />
 <link rel="icon" href="./img/head-flat.png" />
 
 
@@ -248,14 +248,13 @@
       <div>
         <h1 id="hero-title">Kerosene</h1>
         <p class="handle">@kerosene56 · ttvkerosene56</p>
-        <p class="lead">Minecraft streamer and content creator, server developer, and Discord moderator. I run the <strong>Zeno</strong> ecosystem and help Minecraft communities grow and stay safe.</p>
+        <p class="lead">Minecraft streamer and content creator, tier-list developer, and Discord moderator. I run <strong>ZenoTiers</strong> and help Minecraft communities grow and stay safe.</p>
         <div class="roles">
           <span class="chip"><i style="background:var(--red)"></i>Content Creator</span>
           <span class="chip"><i style="background:var(--cyan)"></i>Server Developer</span>
           <span class="chip"><i style="background:var(--gold)"></i>Discord Moderator</span>
         </div>
         <div class="cta">
-          <a class="btn red" href="#zeno">Play on ZenoPvP</a>
           <a class="btn" href="#content">Watch my content</a>
         </div>
       </div>
@@ -268,24 +267,14 @@
     </section>
 
     <section id="zeno" aria-labelledby="zeno-title">
-      <div class="sec-head"><span class="num">01</span><h2 id="zeno-title">The Zeno Ecosystem</h2></div>
-      <p class="sub">A competitive PvP network and its official ranking system, built and run by me.</p>
-      <div class="grid two">
-        <article class="panel card">
-          <span class="stripe" style="background:var(--red)" aria-hidden="true"></span>
-          <span class="meta">Minecraft PvP Server</span>
-          <h3>ZenoPvP</h3>
-          <p>My PvP server, built for competitive fights. Jump in, practice, and climb the tiers.</p>
-          <div class="ip">
-            <code id="ip">zenopvp.shardhosting.net</code>
-            <button type="button" id="copy-ip">Copy IP</button>
-          </div>
-        </article>
+      <div class="sec-head"><span class="num">01</span><h2 id="zeno-title">ZenoTiers</h2></div>
+      <p class="sub">An official Minecraft ranking system, built and run by me.</p>
+      <div class="grid">
         <article class="panel card">
           <span class="stripe" style="background:var(--gold)" aria-hidden="true"></span>
           <span class="meta">Official Tier List</span>
           <h3>ZenoTiers</h3>
-          <p>The official tier list for ZenoPvP. See where every player ranks.</p>
+          <p>The official tier list for Minecraft PvP. See where every player ranks.</p>
           <div class="tiers" aria-hidden="true">
             <span style="background:#ff4d4d">HT1</span><span style="background:#ff8a3d">LT1</span>
             <span style="background:#ffcc33">HT2</span><span style="background:#a6f05a">LT2</span>
@@ -306,7 +295,7 @@
           <div>
             <h3>ZenoTiers <span class="now">Now</span></h3>
             <p class="role" style="color:#c084fc">Lead Dev / Owner</p>
-            <p>Building and running the official tier list for ZenoPvP, from rankings to the website.</p>
+            <p>Building and running the official tier list, from rankings to the website.</p>
           </div>
         </article>
       </div>
@@ -375,7 +364,7 @@
           <p>I&apos;m Kerosene. I stream and make Minecraft content, build and run servers, and moderate Discord communities. From leading development on ZenoTiers to running partnerships at MC Central, I care about building spaces that are fun, fair, and well run.</p>
           <div class="stats">
             <div class="stat">
-  <b style="color:var(--red)">3+</b>
+  <b style="color:var(--red)">1+</b>
   <span style="font-family: 'Press Start 2P', monospace; color: #ffffff; font-size: 11px; font-weight: bold; line-height: 1.6; display: block; margin-top: 10px;">Zeno projects</span></div>
 <div class="stat">
   <b style="color:var(--cyan)">50+</b>
@@ -422,7 +411,6 @@
       setTimeout(() => { btn.textContent = label; }, 1600);
     });
   }
-  bindCopy('copy-ip', 'ip', 'Copy IP');
   bindCopy('copy-dc', 'dc-tag', 'Copy');
 
   // Rubber-band overscroll: past the top or bottom, the page stretches with
